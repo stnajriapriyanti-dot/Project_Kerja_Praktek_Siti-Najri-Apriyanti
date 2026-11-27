@@ -199,6 +199,4 @@ Berdasarkan file yang tersedia, mekanisme yang dapat dipastikan adalah:
 4.  Penghapusan dilakukan berdasarkan `id_arsip`.
 5.  Setelah query dijalankan, pengguna diarahkan ke `search_arsip.php`.
 
-Alur lengkap login, penambahan, pengubahan, dan pencarian arsip perlu
-diverifikasi dari source code halaman terkait.
 
