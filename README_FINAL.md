@@ -245,25 +245,6 @@ Gambaran umum alur penggunaan aplikasi:
 6. Data arsip disimpan dan dikelola pada database MySQL.
 7. Petugas mengakhiri sesi melalui fitur logout.
 
-Alur rinci dan validasi setiap tahap mengikuti implementasi halaman PHP.
-
-## Keamanan
-
-- Simpan password menggunakan `password_hash()` dan verifikasi dengan `password_verify()`.
-- Jangan menyimpan password dalam bentuk teks biasa.
-- Jangan menggunakan konfigurasi database tanpa password pada server produksi.
-- Validasi input di sisi server.
-- Gunakan prepared statement untuk query yang melibatkan input pengguna.
-- Lindungi operasi perubahan data dengan token CSRF.
-- Gunakan metode POST untuk operasi penghapusan dan perubahan data.
-- Batasi akses halaman yang memerlukan autentikasi.
-- Jangan mengunggah kredensial database atau data pribadi peserta ke repository publik.
-- Gunakan HTTPS dan konfigurasi server yang aman saat aplikasi dipublikasikan.
-
-## Pengembangan Dokumentasi
-
-Dokumentasi dapat dilengkapi dengan screenshot halaman login, dashboard, formulir tambah/edit arsip, dan halaman pencarian. Tambahkan pula penjelasan validasi form serta contoh data uji yang tidak memuat informasi pribadi.
-
 ---
 
 **Nama Proyek:** Sistem Informasi Pencatatan dan Pencarian Arsip Dokumen BPJS Ketenagakerjaan  
