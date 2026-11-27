@@ -5,11 +5,6 @@ informasi arsip dokumen BPJS Ketenagakerjaan. Proyek ini menggunakan PHP
 dan MySQL serta dirancang untuk dijalankan pada server lokal menggunakan
 XAMPP.
 
-> **Catatan dokumentasi:** README ini disusun berdasarkan file yang
-> telah tersedia, yaitu `config.php`, `database.sql`, dan
-> `delete_arsip.php`. Penjelasan rinci mengenai halaman login,
-> dashboard, tambah/edit arsip, pencarian, logout, CSS, dan JavaScript
-> perlu disesuaikan setelah source code file-file tersebut tersedia.
 
 ## Daftar Isi
 
