@@ -16,8 +16,7 @@ XAMPP.
 -   [Persiapan dan Instalasi](#persiapan-dan-instalasi)
 -   [Cara Menjalankan](#cara-menjalankan)
 -   [Alur Sistem](#alur-sistem)
--   [Catatan Keamanan](#catatan-keamanan)
--   [Pengembangan Dokumentasi](#pengembangan-dokumentasi)
+
 
 ## Deskripsi Proyek
 
