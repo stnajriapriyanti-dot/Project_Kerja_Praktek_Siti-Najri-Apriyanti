@@ -207,35 +207,3 @@ Berdasarkan file yang tersedia, mekanisme yang dapat dipastikan adalah:
 Alur lengkap login, penambahan, pengubahan, dan pencarian arsip perlu
 diverifikasi dari source code halaman terkait.
 
-## Catatan Keamanan
-
--   Jangan menggunakan akun database tanpa password pada server
-    produksi.
--   Simpan password pengguna menggunakan `password_hash()` dan
-    verifikasi dengan `password_verify()`.
--   Validasi seluruh input dari pengguna di sisi server.
--   Gunakan prepared statement untuk query yang melibatkan input
-    pengguna.
--   Lindungi operasi perubahan data dengan token CSRF.
--   Operasi hapus sebaiknya menggunakan POST, bukan GET.
--   Batasi akses halaman yang memerlukan autentikasi.
--   Jangan mengunggah kredensial database atau data peserta yang
-    bersifat pribadi ke repository publik.
-
-## Pengembangan Dokumentasi
-
-Untuk melengkapi dokumentasi sesuai implementasi sebenarnya, tambahkan
-penjelasan dan tangkapan layar dari file berikut:
-
--   `login.php`
--   `index.php`
--   `dashboard.php`
--   `tambah_arsip.php`
--   `edit_arsip.php`
--   `search_arsip.php`
--   `logout.php`
--   `style.css`
--   `script.js`
-
-Setelah file-file tersebut tersedia, bagian fitur, alur CRUD, tampilan
-antarmuka, dan struktur folder dapat diperinci berdasarkan kode aktual.
