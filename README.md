@@ -224,5 +224,4 @@ arsip-bpjs/
 ├── search_arsip.php                # Halaman pencarian data arsip
 ├── delete_arsip.php                # Proses penghapusan data arsip
 │
-├── database.sql                    # File struktur dan data awal database
-
+└── database.sql                    # File struktur dan data awal database
