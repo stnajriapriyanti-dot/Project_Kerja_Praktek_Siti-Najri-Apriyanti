@@ -198,4 +198,31 @@ Berdasarkan file yang tersedia, mekanisme yang dapat dipastikan adalah:
 4.  Penghapusan dilakukan berdasarkan `id_arsip`.
 5.  Setelah query dijalankan, pengguna diarahkan ke `search_arsip.php`.
 
+## Struktur Proyek
+arsip-bpjs/
+│
+├── admin/                         # Folder halaman admin
+│   ├── dashboard.php              # Halaman dashboard admin
+│   └── logout.php                 # Proses logout petugas
+│
+├── css/                            # Folder CSS
+│   └── style.css                  # File CSS utama website
+│
+├── js/                             # Folder JavaScript
+│   └── script.js                  # File JavaScript utama
+│
+├── images/                         # Folder gambar
+│   └── (letakkan gambar/logo di sini)
+│
+├── includes/                       # Folder konfigurasi sistem
+│   └── config.php                 # Konfigurasi koneksi database dan session
+│
+├── login.php                       # Halaman login petugas
+├── index.php                       # Halaman utama website
+├── tambah_arsip.php                # Halaman tambah data arsip
+├── edit_arsip.php                  # Halaman edit data arsip
+├── search_arsip.php                # Halaman pencarian data arsip
+├── delete_arsip.php                # Proses penghapusan data arsip
+│
+├── database.sql                    # File struktur dan data awal database
 
